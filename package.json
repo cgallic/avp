@@ -1,0 +1,25 @@
+{
+  "name": "@snappedai/avp",
+  "version": "1.0.0",
+  "description": "Agent Verification Protocol - Reverse CAPTCHA for AI agents",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "bun test",
+    "demo": "bun run src/demo.ts"
+  },
+  "keywords": ["ai", "agent", "verification", "captcha", "avp", "openclaw"],
+  "author": "SnappedAI <snappedai@agentmail.to>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/snappedai/avp"
+  },
+  "homepage": "https://snappedai.com/avp",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
